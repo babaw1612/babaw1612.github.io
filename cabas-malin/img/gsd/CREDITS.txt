@@ -1,0 +1,2 @@
+Photos : Grocery Store Dataset, Marcus Klasson et al. (2019), https://github.com/marcusklasson/GroceryStoreDataset
+Licence MIT. Copyright (c) 2019 Marcus Klasson.

@@ -1,0 +1,126 @@
+Photos de fruits, légumes et fruits à coque
+
+Source : Fruits-360 dataset, Mihai Oltean (2017-)
+https://github.com/fruits-360/fruits-360-100x100
+Licence : Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+Images reprises sans modification (100 × 100 px), renommées.
+
+Fichier	Dossier d'origine	Image d'origine
+almonds-1.jpg	Almonds 1	r0_0_100.jpg
+apple-crimson-snow-1.jpg	Apple Crimson Snow 1	19_100.jpg
+apple-golden-1.jpg	Apple Golden 1	19_100.jpg
+apple-granny-smith-1.jpg	Apple Granny Smith 1	26_100.jpg
+apple-pink-lady-1.jpg	Apple Pink Lady 1	20_100.jpg
+apple-red-1.jpg	Apple Red 1	26_100.jpg
+apple-red-2.jpg	Apple Red 2	26_100.jpg
+apple-red-delicious-1.jpg	Apple Red Delicious 1	39_100.jpg
+apple-red-yellow-1.jpg	Apple Red Yellow 1	26_100.jpg
+apricot-1.jpg	Apricot 1	26_100.jpg
+avocado-1.jpg	Avocado 1	25_100.jpg
+avocado-black-1.jpg	Avocado Black 1	r0_0_100.jpg
+banana-1.jpg	Banana 1	83_100.jpg
+banana-lady-finger-1.jpg	Banana Lady Finger 1	19_100.jpg
+banana-red-1.jpg	Banana Red 1	22_100.jpg
+bean-pod-1.jpg	Bean pod 1	r1_0_100.jpg
+beetroot-1.jpg	Beetroot 1	19_100.jpg
+blackberry-1.jpg	Blackberry 1	r0_0_100.jpg
+blueberry-1.jpg	Blueberry 1	19_100.jpg
+cabbage-red-1.jpg	Cabbage red 1	r1_0_100.jpg
+cabbage-white-1.jpg	Cabbage white 1	r0_0_100.jpg
+caju-seed-1.jpg	Caju seed 1	r0_0_100.jpg
+cantaloupe-1.jpg	Cantaloupe 1	19_100.jpg
+carambola-1.jpg	Carambola 1	19_100.jpg
+carrot-1.jpg	Carrot 1	r0_0_100.jpg
+cauliflower-1.jpg	Cauliflower 1	74_100.jpg
+cherimoya-1.jpg	Cherimoya 1	r0_0_100.jpg
+cherry-1.jpg	Cherry 1	26_100.jpg
+cherry-rainier-1.jpg	Cherry Rainier 1	19_100.jpg
+cherry-wax-black-1.jpg	Cherry Wax Black 1	19_100.jpg
+cherry-wax-yellow-1.jpg	Cherry Wax Yellow 1	19_100.jpg
+chestnut-1.jpg	Chestnut 1	19_100.jpg
+clementine-1.jpg	Clementine 1	21_100.jpg
+cocos-1.jpg	Cocos 1	37_100.jpg
+corn-husk-1.jpg	Corn Husk 1	31_100.jpg
+cucumber-1.jpg	Cucumber 1	r0_0_100.jpg
+dates-1.jpg	Dates 1	29_100.jpg
+eggplant-1.jpg	Eggplant 1	19_100.jpg
+eggplant-long-1.jpg	Eggplant long 1	r0_0_100.jpg
+fig-1.jpg	Fig 1	19_100.jpg
+garlic-bulb-1.jpg	garlic bulb 1	r0_0_100.jpg
+ginger-1.jpg	Ginger 1	22_100.jpg
+gooseberry-1.jpg	Gooseberry 1	r0_0_100.jpg
+granadilla-1.jpg	Granadilla 1	19_100.jpg
+grape-blue-1.jpg	Grape Blue 1	22_100.jpg
+grape-pink-1.jpg	Grape Pink 1	26_100.jpg
+grape-white-1.jpg	Grape White 1	20_100.jpg
+grapefruit-pink-1.jpg	Grapefruit Pink 1	19_100.jpg
+grapefruit-white-1.jpg	Grapefruit White 1	26_100.jpg
+guava-1.jpg	Guava 1	19_100.jpg
+hazelnut-1.jpg	Nut Forest 1	141_100.jpg
+huckleberry-1.jpg	Huckleberry 1	23_100.jpg
+kaki-1.jpg	Kaki 1	32_100.jpg
+kiwi-1.jpg	Kiwi 1	26_100.jpg
+kohlrabi-1.jpg	Kohlrabi 1	60_100.jpg
+kumquats-1.jpg	Kumquats 1	28_100.jpg
+lemon-1.jpg	Lemon 1	26_100.jpg
+lemon-meyer-1.jpg	Lemon Meyer 1	20_100.jpg
+limes-1.jpg	Limes 1	19_100.jpg
+lychee-1.jpg	Lychee 1	35_100.jpg
+mandarine-1.jpg	Mandarine 1	19_100.jpg
+mango-1.jpg	Mango 1	33_100.jpg
+mango-red-1.jpg	Mango Red 1	23_100.jpg
+mangostan-1.jpg	Mangostan 1	19_100.jpg
+melon-piel-de-sapo-1.jpg	Melon Piel de Sapo 1	30_100.jpg
+mushroom-champignon-1.jpg	Mushroom champignon 1	r0_0_100.jpg
+nectarine-1.jpg	Nectarine 1	26_100.jpg
+nectarine-flat-1.jpg	Nectarine Flat 1	19_100.jpg
+nut-pecan-1.jpg	Nut Pecan 1	20_100.jpg
+onion-red-1.jpg	Onion Red 1	27_100.jpg
+onion-white-1.jpg	Onion White 1	19_100.jpg
+orange-1.jpg	Orange 1	26_100.jpg
+papaya-1.jpg	Papaya 1	26_100.jpg
+passion-fruit-1.jpg	Passion Fruit 1	19_100.jpg
+peach-1.jpg	Peach 1	26_100.jpg
+peach-flat-1.jpg	Peach Flat 1	26_100.jpg
+pear-1.jpg	Pear 1	26_100.jpg
+pear-abate-1.jpg	Pear Abate 1	25_100.jpg
+pear-forelle-1.jpg	Pear Forelle 1	19_100.jpg
+pear-kaiser-1.jpg	Pear Kaiser 1	45_100.jpg
+pear-red-1.jpg	Pear Red 1	19_100.jpg
+pear-williams-1.jpg	Pear Williams 1	25_100.jpg
+pepino-1.jpg	Pepino 1	19_100.jpg
+pepper-green-1.jpg	Pepper Green 1	19_100.jpg
+pepper-orange-1.jpg	Pepper Orange 1	19_100.jpg
+pepper-red-1.jpg	Pepper Red 1	27_100.jpg
+pepper-yellow-1.jpg	Pepper Yellow 1	20_100.jpg
+physalis-with-husk-1.jpg	Physalis with Husk 1	54_100.jpg
+pineapple-1.jpg	Pineapple 1	33_100.jpg
+pineapple-mini-1.jpg	Pineapple Mini 1	29_100.jpg
+pistachio-1.jpg	Pistachio 1	r0_0_100.jpg
+pitahaya-red-1.jpg	Pitahaya Red 1	22_100.jpg
+plum-1.jpg	Plum 1	26_100.jpg
+pomegranate-1.jpg	Pomegranate 1	26_100.jpg
+pomelo-sweetie-1.jpg	Pomelo Sweetie 1	54_100.jpg
+potato-red-1.jpg	Potato Red 1	19_100.jpg
+potato-sweet-1.jpg	Potato Sweet 1	19_100.jpg
+potato-white-1.jpg	Potato White 1	37_100.jpg
+quince-1.jpg	Quince 1	50_100.jpg
+rambutan-1.jpg	Rambutan 1	19_100.jpg
+raspberry-1.jpg	Raspberry 2	r0_158_100.jpg
+redcurrant-1.jpg	Redcurrant 1	19_100.jpg
+salak-1.jpg	Salak 1	41_100.jpg
+strawberry-1.jpg	Strawberry 1	26_100.jpg
+tamarillo-1.jpg	Tamarillo 1	49_100.jpg
+tangelo-1.jpg	Tangelo 1	19_100.jpg
+tomato-1.jpg	Tomato 1	22_100.jpg
+tomato-cherry-red-1.jpg	Tomato Cherry Red 1	21_100.jpg
+tomato-heart-1.jpg	Tomato Heart 1	21_100.jpg
+tomato-maroon-1.jpg	Tomato Maroon 1	20_100.jpg
+tomato-yellow-1.jpg	Tomato Yellow 1	36_100.jpg
+walnut-1.jpg	Walnut 1	51_100.jpg
+watermelon-1.jpg	Watermelon 1	19_100.jpg
+zucchini-1.jpg	Zucchini 1	r0_0_100.jpg
+zucchini-dark-1.jpg	Zucchini dark 1	r0_0_100.jpg
+zucchini-green-1.jpg	Zucchini Green 1	r1_0_100.jpg
+peanut-shell-2x-1.jpg	Peanut shell 2x 1	r0_25_100.jpg
