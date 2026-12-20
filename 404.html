@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Noesia — Ta garde-robe a déjà la réponse</title>
+    <meta name="description" content="Ta tenue du jour en quelques secondes, tirée de ta propre garde-robe, selon la météo, ta journée et ton humeur." />
+    <meta name="theme-color" content="#24163f" />
+    <meta name="color-scheme" content="dark" />
+    <!-- Sécurité : la politique de contenu voyage avec la page (hébergement sans en-têtes serveur). -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.hf.space; font-src 'self' data:; media-src 'self' blob:; connect-src 'self' data: blob: https://api.open-meteo.com https://geocoding-api.open-meteo.com https://*.hf.space https://huggingface.co https://*.huggingface.co https://noesia.netlify.app; worker-src 'self'; base-uri 'self'; form-action 'self'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Noesia" />
+    <style id="expo-reset">
+      html, body { height: 100%; background: #0e0a16; }
+      body { overflow: hidden; margin: 0; -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }
+      #root { display: flex; height: 100%; flex: 1; }
+      #boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; color: #e4e1ec; font: 200 40px/1 system-ui, sans-serif; letter-spacing: 2px; }
+      @media (prefers-reduced-motion: no-preference) { #boot { animation: p 1.6s ease-in-out infinite alternate; } }
+      @keyframes p { from { opacity: .5 } to { opacity: 1 } }
+    </style>
+  <meta name="theme-color" content="#24163f">
+<link rel="icon" href="/favicon.ico"/></head>
+  <body>
+    <noscript>Active JavaScript pour utiliser Noesia.</noscript>
+    <div id="boot" aria-hidden="true">NoesIa</div>
+    <div id="root"></div>
+    <!-- Formulaires détectés par Netlify Forms (avis des testeuses, statistiques anonymes). -->
+    <form name="avis" netlify netlify-honeypot="bot-field" hidden>
+      <input name="bot-field" /><textarea name="message"></textarea><input name="note" /><input name="ressenti" /><textarea name="stats"></textarea>
+    </form>
+    <form name="stats" netlify netlify-honeypot="bot-field" hidden><input name="bot-field" /><textarea name="stats"></textarea></form>
+    <script src="boot.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-054c83ed03925b4c967be65d3638d8dd.js" defer></script><script src="/_expo/static/js/web/index-9cdf9fa600eb835cd51f4902a49873ae.js" defer></script>
+</body>
+</html>
