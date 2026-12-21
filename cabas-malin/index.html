@@ -404,7 +404,7 @@ body::after{background:radial-gradient(circle,var(--emer),transparent 65%);botto
 .logo.rph .rspr{display:block;position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);height:100%;aspect-ratio:4/3;background-size:500% 500%;background-repeat:no-repeat}
 .rc .logo.rph{height:220px!important}
 </style>
-</head>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f5132"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"></head>
 <body>
 <header class="top"><div class="topin"><span class="brand"><i>🧺</i>Cabas Malin</span><button class="thm" id="thm" aria-label="Changer de thème">🌙</button><nav class="tabs navt"><button id="t6" class="on"><span class="ni">🏠</span>Accueil</button><button id="t7"><span class="ni">🏬</span>Magasins</button><button id="t1"><span class="ni">🔥</span>Promos & produits</button><button id="t2"><span class="ni">🛒</span>Ma liste <span id="cnt"></span></button><button id="t3"><span class="ni">🍝</span>Recettes</button><button id="t5"><span class="ni">🥂</span>Apéritifs</button><button id="t9"><span class="ni">🎂</span>Gâteaux</button><button id="t8"><span class="ni">🍰</span>Desserts</button><button id="t4"><span class="ni">📅</span>Planning</button><button id="t10"><span class="ni">🧺</span>Garde-manger</button></nav><div class="sidefoot" id="sf"></div></div></header>
 <main>
@@ -848,5 +848,35 @@ var t=0;new MutationObserver(function(){clearTimeout(t);t=setTimeout(scan,120)})
 /* Effet de changement de page */
 (function(){var ov=document.createElement("div");ov.id="pfx";ov.setAttribute("aria-hidden","true");document.body.appendChild(ov);
 window.pageFx=function(n){var v=document.getElementById("v"+n);if(!v||matchMedia("(prefers-reduced-motion: reduce)").matches)return;ov.classList.remove("go");v.classList.remove("venter");void ov.offsetWidth;ov.classList.add("go");v.classList.add("venter")}})();
+
+/* ===== Comparateur de panier ===== */
+(function(){var ST=[["li","Lidl"],["ca","Carrefour"],["im","Intermarché"],["le","E.Leclerc"],["au","Auchan"]],
+STOP=/^(de|du|des|la|le|les|au|aux|en|et|à|a|avec|sans|pour|façon|bio|lot|x?\d.*|g|kg|cl|ml|l|pièces?|tranches?|sachet|pack|boîte|deluxe|original|offre|carte|avantage|lidl|plus)$/i;
+function nrm(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[()«»"’',.·/]/g," ")}
+function keys(n){return nrm(n).split(/\s+/).filter(function(w){return w.length>2&&!STOP.test(w)}).slice(0,2)}
+function match(item,p){var a=keys(item),b=nrm(p[0]);if(!a.length)return false;return a.every(function(w){return (" "+b+" ").indexOf(" "+w)>=0})}
+function wt(n){var m=nrm(n).match(/(?:(\d+)\s*[x×]\s*)?(\d+(?:[.,]\d+)?)\s*(kg|g|cl|ml|l)\b/);if(!m)return 0;var v=parseFloat(m[2].replace(",","."))*({kg:1000,g:1,l:1000,cl:10,ml:1})[m[3]];return v*(m[1]?+m[1]:1)}
+function best(x){var r={},wi=wt(x.n);ST.forEach(function(s){var c=null;if(x.s===s[0]&&x.p)c=x.p;P.forEach(function(p){if(p[1]!==s[0]||!(p[2]>0)||!match(x.n,p))return;var v=p[2],wp=wt(p[0]);if(wi&&wp){var k=wi/wp;if(k<.4||k>2.5)return;v=p[2]*k}if(c===null||v<c)c=v});r[s[0]]=c});return r}
+function cmp(){var B=L.map(best),T=ST.map(function(s){var t=0,f=0;L.forEach(function(x,i){var v=B[i][s[0]];if(v!==null){t+=v*x.q;f++}else t+=(x.p||0)*x.q});return{s:s,t:t,f:f}});
+T.sort(function(a,b){return b.f-a.f||a.t-b.t});var full=T.filter(function(t){return t.f>0}).sort(function(a,b){return a.t-b.t}),split={},st=0;
+L.forEach(function(x,i){var m=null,k=null;ST.forEach(function(s){var v=B[i][s[0]];if(v!==null&&(m===null||v<m)){m=v;k=s[1]}});if(m===null){m=x.p||0;k="Prix habituel"}st+=m*x.q;(split[k]=split[k]||[]).push(x.n+(x.q>1?" ×"+x.q:""))});
+return{full:full,split:split,st:st}}
+function draw(){var box=document.getElementById("cmpb");if(!box)return;if(!L.length){box.hidden=true;return}box.hidden=false;
+var body=document.getElementById("cmpc");if(!body||body.hidden)return;var r=cmp();if(!r.full.length){body.innerHTML='<p class="mt">Aucun article de ta liste n’est dans les promos connues des magasins cette semaine.</p>';return}
+var half=Math.ceil(L.length/2),w=r.full.filter(function(t){return t.f>=half})[0]||r.full[0],max=r.full[r.full.length-1].t,h='<div class="cmp-best">🏆 Le moins cher : <b>'+w.s[1]+'</b> ≈ '+eur(w.t)+(r.full.length>1?' <span class="cmp-sv">−'+eur(max-w.t)+' vs le plus cher</span>':'')+'</div>';
+h+=r.full.map(function(t,i){return '<div class="cmp-row'+(t!==w?'':' win')+'"><span class="cmp-n">'+t.s[1]+'</span><span class="cmp-bar"><i style="width:'+(max?t.t/max*100:0).toFixed(0)+'%"></i></span><b>'+eur(t.t)+'</b><span class="mt cmp-f">'+t.f+'/'+L.length+' trouvés</span></div>'}).join("");
+var ks=Object.keys(r.split);if(ks.length>1&&r.st<w.t-2){h+='<div class="cmp-split"><b>✂️ En partageant tes courses : ≈ '+eur(r.st)+'</b> (−'+eur(w.t-r.st)+')'+ks.map(function(k){return '<div class="mt"><b>'+k+'</b> : '+r.split[k].join(", ")+'</div>'}).join("")+'</div>'}
+h+='<p class="mt cmp-note">Calcul d’après les prix des catalogues de la semaine. Un article absent d’un magasin est compté à son prix actuel. Prix à confirmer en magasin.</p>';body.innerHTML=h}
+var v2=document.getElementById("v2"),lst=document.getElementById("list");
+var d=document.createElement("div");d.id="cmpb";d.className="cmp";d.hidden=true;d.innerHTML='<button class="btn cmp-go" id="cmpt" type="button">💶 Où faire mes courses le moins cher ?</button><div id="cmpc" hidden></div>';v2.insertBefore(d,lst);
+document.getElementById("cmpt").onclick=function(){var c=document.getElementById("cmpc");c.hidden=!c.hidden;this.classList.toggle("on",!c.hidden);draw()};
+var _r=rList;rList=function(){_r();draw()};draw();
+var cs=document.createElement("style");cs.textContent='.cmp{margin:10px 0 14px}.cmp-go{width:100%;height:48px;background:linear-gradient(90deg,#b8860b,#d4af37);color:#1d1600}.cmp-go.on{border-radius:16px 16px 0 0}#cmpc{background:var(--card);border-radius:0 0 18px 18px;box-shadow:var(--sh);padding:14px 16px}.cmp-best{font-size:17px;margin-bottom:10px}.cmp-sv{display:inline-block;background:#e6f4ea;color:#14532d;border-radius:10px;padding:2px 8px;font-size:13px;font-weight:700}.cmp-row{display:grid;grid-template-columns:96px 1fr auto;gap:4px 10px;align-items:center;padding:6px 0}.cmp-row.win .cmp-n{font-weight:800}.cmp-bar{height:10px;background:rgba(127,127,127,.15);border-radius:6px;overflow:hidden}.cmp-bar i{display:block;height:100%;background:#9ca3af;border-radius:6px}.cmp-row.win .cmp-bar i{background:#d4af37}.cmp-f{grid-column:2/4;font-size:12px}.cmp-split{margin-top:12px;padding:10px 12px;border-radius:14px;background:rgba(212,175,55,.12)}.cmp-split .mt{margin-top:4px}.cmp-note{font-size:12px;margin-top:10px}';document.head.appendChild(cs)})();
+/* ===== Mode magasin : écran toujours allumé ===== */
+(function(){var wl=null;function on(){if("wakeLock" in navigator)navigator.wakeLock.request("screen").then(function(l){wl=l}).catch(function(){})}function off(){if(wl){wl.release().catch(function(){});wl=null}}
+var sh=document.getElementById("shop");new MutationObserver(function(){sh.hidden?off():(wl||on())}).observe(sh,{attributes:true,attributeFilter:["hidden"]});
+document.addEventListener("visibilitychange",function(){if(!sh.hidden&&document.visibilityState==="visible")on()})})();
+/* ===== Installation (PWA) ===== */
+if("serviceWorker" in navigator&&location.protocol==="https:"&&!/claude|anthropic/.test(location.hostname))window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){})});
 </script></body>
 </html>
